@@ -1,0 +1,2 @@
+positivity, pairs, triples, upper: 18 36 48 48
+Exact match for all 150 oriented facets.
